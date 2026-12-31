@@ -1,21 +1,14 @@
-- 👋 Hi, I’m @jiangqinshen
-- 👀 I’m interested in C   
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Jqsfree
 
-<!---
-Jqsfree/Jqsfree is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 视频与数据工具
 
-## 项目导航
+| 项目 | 用途 |
+| --- | --- |
+| [youtube_down](https://github.com/Jqsfree/youtube_down) | 通过桌面界面或命令行单条、批量下载视频。 |
+| [video-incese](https://github.com/Jqsfree/video-incese) | 从长视频中截取白模动作与渲染效果同时出现的连续片段。 |
+| [corpus](https://github.com/Jqsfree/corpus) | 为英文视频标题构建领域词表，扩展检索关键词。 |
+| [cleaning_core](https://github.com/Jqsfree/cleaning_core) | 用 Python 或命令行读取 CSV 和 Parquet，按规则过滤、去重和质检。 |
 
-- [视频采集与清洗](https://github.com/Jqsfree/cleaning)：公开采集脚本、通用清洗、体育和 EXO 项目。
-- [视频下载桌面工具](https://github.com/Jqsfree/youtube_down)：基于 yt-dlp 与 PySide6 的下载应用。
-- [智能商店助手](https://github.com/Jqsfree/smart-shop-agent)：商店业务 Agent 与客户查询服务。
-- [演界网部署](https://github.com/Jqsfree/yanjie-deploy)：PHP 网站的 Docker 部署工具。
-- [Emacs 配置](https://github.com/Jqsfree/emacs.d)：个人编辑器配置。
-- [GitHub 学习材料](https://github.com/Jqsfree/skills-github-pages)：GitHub Pages 课程及学习资料。
+## 业务应用
+
+[凯堡软装销售开单](https://github.com/Jqsfree/-ERP) · 面向软装和布料商户的 Android 离线开单工具，支持收款、退款和冲销。
